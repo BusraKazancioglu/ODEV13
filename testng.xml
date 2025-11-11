@@ -1,0 +1,10 @@
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Maas Hesaplama Suite" >
+
+    <test name="Maas Hesap Dogrulama">
+        <classes>
+            <class name="MaasHesapDogrulama"/>
+        </classes>
+    </test>
+</suite>
